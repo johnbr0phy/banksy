@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-27T15:53:17Z",
+  "last_updated": "2026-11-28T14:49:41Z",
   "lots": [
     {
       "id": "roseberys-inv-47d950afe85c",
@@ -285,22 +285,6 @@
       "currency": "GBP",
       "url": "https://www.invaluable.com/auction-lot/banksy-b-1974-toxic-mary-signed-81a-c-c024811fc0",
       "image_url": "https://image.invaluable.com/housePhotos/Forum-Auctions/87/823187/H20198-Lx1daJ3Fqckack.jpg",
-      "source": "forum",
-      "status": "upcoming",
-      "is_original": true
-    },
-    {
-      "id": "forum-inv-4fff7716daa7",
-      "print_name": "Wall and Piece, first edition, 2005",
-      "auction_house": "Forum Auctions",
-      "auction_date": "",
-      "edition": "",
-      "low_estimate": 200,
-      "high_estimate": 300,
-      "realised_price": null,
-      "currency": "GBP",
-      "url": "https://www.invaluable.com/auction-lot/banksy-wall-and-piece-first-edition-2005-124-c-69564b1b6a",
-      "image_url": "https://image.invaluable.com/housePhotos/Forum-Auctions/85/823185/H20198-LXIxUSwEVO3s0W.jpg",
       "source": "forum",
       "status": "upcoming",
       "is_original": true
