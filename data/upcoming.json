@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T06:39:20Z",
+  "last_updated": "2026-12-05T14:58:39Z",
   "lots": [
     {
       "id": "forum-inv-9b05014dc143",
@@ -125,22 +125,6 @@
       "currency": "GBP",
       "url": "https://www.invaluable.com/auction-lot/banksy-british-1974-soup-can-2005-193-c-57ab1cc11d",
       "image_url": "https://image.invaluable.com/housePhotos/TrumanWard/63/823263/H21746-LKHRiqGo17ommc.jpg",
-      "source": "tateward",
-      "status": "upcoming",
-      "is_original": true
-    },
-    {
-      "id": "tateward-inv-5ea305ff3496",
-      "print_name": "Grannies",
-      "auction_house": "Tate Ward",
-      "auction_date": "",
-      "edition": "",
-      "low_estimate": 10000,
-      "high_estimate": 12000,
-      "realised_price": null,
-      "currency": "GBP",
-      "url": "https://www.invaluable.com/auction-lot/banksy-british-1974-grannies-2006-189-c-657ebbf246",
-      "image_url": "https://image.invaluable.com/housePhotos/TrumanWard/63/823263/H21746-LiIcGlIKpBDlKB.jpg",
       "source": "tateward",
       "status": "upcoming",
       "is_original": true
@@ -286,6 +270,54 @@
       "url": "https://www.invaluable.com/auction-lot/banksy-british-born-1974-nola-a-p-green-to-blue-s-155-c-272fa0d44f",
       "image_url": "https://image.invaluable.com/housePhotos/Bonhams/59/823659/H22141-LnTx3NnzYnyK2r.jpg",
       "source": "bonhams",
+      "status": "upcoming",
+      "is_original": true
+    },
+    {
+      "id": "tateward-inv-1ead075a6bee",
+      "print_name": "Cnd Soldiers",
+      "auction_house": "Tate Ward",
+      "auction_date": "",
+      "edition": "",
+      "low_estimate": 7000,
+      "high_estimate": 9000,
+      "realised_price": null,
+      "currency": "GBP",
+      "url": "https://www.invaluable.com/auction-lot/banksy-british-1974-cnd-soldiers-2005-189-c-657ebbf246",
+      "image_url": "https://image.invaluable.com/housePhotos/TrumanWard/63/823263/H21746-LAxv6a9PiTcGqJ.jpg",
+      "source": "tateward",
+      "status": "upcoming",
+      "is_original": true
+    },
+    {
+      "id": "tateward-inv-8447b1f3a209",
+      "print_name": "Welcome to Hell",
+      "auction_house": "Tate Ward",
+      "auction_date": "",
+      "edition": "",
+      "low_estimate": 8000,
+      "high_estimate": 12000,
+      "realised_price": null,
+      "currency": "GBP",
+      "url": "https://www.invaluable.com/auction-lot/banksy-british-1974-welcome-to-hell-red-2004-188a-c-f839e066b1",
+      "image_url": "https://image.invaluable.com/housePhotos/TrumanWard/63/823263/H21746-LK24aC4UOP8yqd.jpg",
+      "source": "tateward",
+      "status": "upcoming",
+      "is_original": true
+    },
+    {
+      "id": "tateward-inv-3cfe7c8294b3",
+      "print_name": "Very Little Helps",
+      "auction_house": "Tate Ward",
+      "auction_date": "",
+      "edition": "",
+      "low_estimate": 18000,
+      "high_estimate": 22000,
+      "realised_price": null,
+      "currency": "GBP",
+      "url": "https://www.invaluable.com/auction-lot/banksy-british-1974-'very-little-helps-2008-186a-c-ad926a9db8",
+      "image_url": "https://image.invaluable.com/housePhotos/TrumanWard/63/823263/H21746-LLcJ3mBgxsi6N1.jpg",
+      "source": "tateward",
       "status": "upcoming",
       "is_original": true
     }
