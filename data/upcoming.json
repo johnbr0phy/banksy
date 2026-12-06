@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T14:58:39Z",
+  "last_updated": "2026-12-06T14:57:32Z",
   "lots": [
     {
       "id": "forum-inv-9b05014dc143",
@@ -317,6 +317,22 @@
       "currency": "GBP",
       "url": "https://www.invaluable.com/auction-lot/banksy-british-1974-'very-little-helps-2008-186a-c-ad926a9db8",
       "image_url": "https://image.invaluable.com/housePhotos/TrumanWard/63/823263/H21746-LLcJ3mBgxsi6N1.jpg",
+      "source": "tateward",
+      "status": "upcoming",
+      "is_original": true
+    },
+    {
+      "id": "tateward-inv-0dd0e8d7c0d0",
+      "print_name": "Toxic Mary",
+      "auction_house": "Tate Ward",
+      "auction_date": "",
+      "edition": "",
+      "low_estimate": 7000,
+      "high_estimate": 9000,
+      "realised_price": null,
+      "currency": "GBP",
+      "url": "https://www.invaluable.com/auction-lot/banksy-british-1974-toxic-mary-2004-187a-c-93a9962a6b",
+      "image_url": "https://image.invaluable.com/housePhotos/TrumanWard/63/823263/H21746-LCpgYXIrfc7XB5.jpg",
       "source": "tateward",
       "status": "upcoming",
       "is_original": true
