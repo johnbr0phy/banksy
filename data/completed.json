@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T22:44:00Z",
+  "last_updated": "2026-12-12T21:19:43Z",
   "lots": [
     {
       "id": "phillips-ecb3236ca2c5",
@@ -6701,6 +6701,22 @@
       "currency": "GBP",
       "url": "https://www.tateward.com/auction/lot/165-banksy-british-1974--lenin-on-roller-skates-2003/",
       "image_url": "https://trumanward.goauction.co.uk/stock/23070-0-small.jpg?v=63922664826357",
+      "source": "tateward",
+      "status": "completed",
+      "is_original": true
+    },
+    {
+      "id": "tateward-b74b39b6cdac",
+      "print_name": "Estimated at £8,000 - £12,000",
+      "auction_house": "Tate Ward",
+      "auction_date": "",
+      "edition": "",
+      "low_estimate": 8000,
+      "high_estimate": 12000,
+      "realised_price": 10625,
+      "currency": "GBP",
+      "url": "https://www.tateward.com/auction/lot/186-banksy-british-1974--barcode-2003/",
+      "image_url": "https://trumanward.goauction.co.uk/stock/23522-2-small.jpg?v=63931394509120",
       "source": "tateward",
       "status": "completed",
       "is_original": true
