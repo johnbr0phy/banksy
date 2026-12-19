@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T11:50:54Z",
+  "last_updated": "2026-12-19T11:20:33Z",
   "lots": [
     {
       "id": "phillips-ecb3236ca2c5",
@@ -12,7 +12,7 @@
       "realised_price": 58050,
       "currency": "GBP",
       "url": "https://www.phillips.com/detail/banksy/239155",
-      "image_url": "https://dist.phillips.com/auction-assets/UK030326/239155_001.jpg?bg-color=ffffff&pad=0&fit=bounds&height=550&optimize=medium&width=605",
+      "image_url": "",
       "source": "phillips",
       "status": "completed",
       "is_original": true
@@ -28,7 +28,7 @@
       "realised_price": 109650,
       "currency": "GBP",
       "url": "https://www.phillips.com/detail/banksy/239013",
-      "image_url": "https://dist.phillips.com/auction-assets/UK030326/239013_001.jpg?bg-color=ffffff&pad=0&fit=bounds&height=550&optimize=medium&width=605",
+      "image_url": "",
       "source": "phillips",
       "status": "completed",
       "is_original": true
@@ -44,7 +44,7 @@
       "realised_price": 15480,
       "currency": "GBP",
       "url": "https://www.phillips.com/detail/banksy/238645",
-      "image_url": "https://dist.phillips.com/auction-assets/UK030326/238645_001.jpg?bg-color=ffffff&pad=0&fit=bounds&height=550&optimize=medium&width=605",
+      "image_url": "",
       "source": "phillips",
       "status": "completed",
       "is_original": true
@@ -60,7 +60,7 @@
       "realised_price": 270900,
       "currency": "GBP",
       "url": "https://www.phillips.com/detail/banksy/230952",
-      "image_url": "https://dist.phillips.com/auction-assets/UK010526/230952_001.jpg?bg-color=ffffff&pad=0&fit=bounds&height=550&optimize=medium&width=605",
+      "image_url": "",
       "source": "phillips",
       "status": "completed",
       "is_original": true
@@ -76,7 +76,7 @@
       "realised_price": 122550,
       "currency": "GBP",
       "url": "https://www.phillips.com/detail/banksy/233345",
-      "image_url": "https://dist.phillips.com/auction-assets/UK010526/233345_001.jpg?bg-color=ffffff&pad=0&fit=bounds&height=550&optimize=medium&width=605",
+      "image_url": "",
       "source": "phillips",
       "status": "completed",
       "is_original": true
@@ -364,7 +364,7 @@
       "realised_price": 28380,
       "currency": "GBP",
       "url": "https://www.phillips.com/detail/banksy/228183",
-      "image_url": "https://dist.phillips.com/auction-assets/UK030226/228183_001.jpg?bg-color=ffffff&pad=0&fit=bounds&height=550&optimize=medium&width=605",
+      "image_url": "",
       "source": "phillips",
       "status": "completed",
       "is_original": true
@@ -412,7 +412,7 @@
       "realised_price": 19350,
       "currency": "GBP",
       "url": "https://www.phillips.com/detail/banksy/230944",
-      "image_url": "",
+      "image_url": "https://dist.phillips.com/auction-assets/UK030226/230944_001.jpg?bg-color=ffffff&pad=0&fit=bounds&height=550&optimize=medium&width=605",
       "source": "phillips",
       "status": "completed",
       "is_original": true
@@ -428,7 +428,7 @@
       "realised_price": 116100,
       "currency": "GBP",
       "url": "https://www.phillips.com/detail/banksy/235727",
-      "image_url": "",
+      "image_url": "https://dist.phillips.com/auction-assets/UK030226/235727_001.jpg?bg-color=ffffff&pad=0&fit=bounds&height=550&optimize=medium&width=605",
       "source": "phillips",
       "status": "completed",
       "is_original": true
@@ -444,7 +444,7 @@
       "realised_price": 24510,
       "currency": "GBP",
       "url": "https://www.phillips.com/detail/banksy/231920",
-      "image_url": "",
+      "image_url": "https://dist.phillips.com/auction-assets/UK030226/231920_001.jpg?bg-color=ffffff&pad=0&fit=bounds&height=550&optimize=medium&width=605",
       "source": "phillips",
       "status": "completed",
       "is_original": true
@@ -604,7 +604,7 @@
       "realised_price": 11610,
       "currency": "GBP",
       "url": "https://www.phillips.com/detail/banksy/228388",
-      "image_url": "https://dist.phillips.com/auction-assets/UK030126/228388_001.jpg?bg-color=ffffff&pad=0&fit=bounds&height=550&optimize=medium&width=605",
+      "image_url": "",
       "source": "phillips",
       "status": "completed",
       "is_original": true
@@ -620,7 +620,7 @@
       "realised_price": 23220,
       "currency": "GBP",
       "url": "https://www.phillips.com/detail/banksy/228705",
-      "image_url": "https://dist.phillips.com/auction-assets/UK030126/228705_001.jpg?bg-color=ffffff&pad=0&fit=bounds&height=550&optimize=medium&width=605",
+      "image_url": "",
       "source": "phillips",
       "status": "completed",
       "is_original": true
@@ -652,7 +652,7 @@
       "realised_price": 30960,
       "currency": "GBP",
       "url": "https://www.phillips.com/detail/banksy/228412",
-      "image_url": "https://dist.phillips.com/auction-assets/UK010725/228412_001.jpg?bg-color=ffffff&pad=0&fit=bounds&height=550&optimize=medium&width=605",
+      "image_url": "",
       "source": "phillips",
       "status": "completed",
       "is_original": true
@@ -844,7 +844,7 @@
       "realised_price": 10160,
       "currency": "GBP",
       "url": "https://www.phillips.com/detail/banksy/215442",
-      "image_url": "https://dist.phillips.com/auction-assets/UK030225/215442_001.jpg?bg-color=ffffff&pad=0&fit=bounds&height=550&optimize=medium&width=605",
+      "image_url": "",
       "source": "phillips",
       "status": "completed",
       "is_original": true
@@ -860,7 +860,7 @@
       "realised_price": 127000,
       "currency": "GBP",
       "url": "https://www.phillips.com/detail/banksy/217707",
-      "image_url": "https://dist.phillips.com/auction-assets/UK030225/217707_001.jpg?bg-color=ffffff&pad=0&fit=bounds&height=550&optimize=medium&width=605",
+      "image_url": "",
       "source": "phillips",
       "status": "completed",
       "is_original": true
@@ -908,7 +908,7 @@
       "realised_price": 24130,
       "currency": "GBP",
       "url": "https://www.phillips.com/detail/banksy/218168",
-      "image_url": "",
+      "image_url": "https://dist.phillips.com/auction-assets/UK030225/218168_001.jpg?bg-color=ffffff&pad=0&fit=bounds&height=550&optimize=medium&width=605",
       "source": "phillips",
       "status": "completed",
       "is_original": true
@@ -924,7 +924,7 @@
       "realised_price": 107950,
       "currency": "GBP",
       "url": "https://www.phillips.com/detail/banksy/217708",
-      "image_url": "",
+      "image_url": "https://dist.phillips.com/auction-assets/UK030225/217708_001.jpg?bg-color=ffffff&pad=0&fit=bounds&height=550&optimize=medium&width=605",
       "source": "phillips",
       "status": "completed",
       "is_original": true
@@ -940,7 +940,7 @@
       "realised_price": 25400,
       "currency": "GBP",
       "url": "https://www.phillips.com/detail/banksy/217710",
-      "image_url": "",
+      "image_url": "https://dist.phillips.com/auction-assets/UK030225/217710_001.jpg?bg-color=ffffff&pad=0&fit=bounds&height=550&optimize=medium&width=605",
       "source": "phillips",
       "status": "completed",
       "is_original": true
@@ -956,7 +956,7 @@
       "realised_price": 29210,
       "currency": "GBP",
       "url": "https://www.phillips.com/detail/banksy/217711",
-      "image_url": "",
+      "image_url": "https://dist.phillips.com/auction-assets/UK030225/217711_001.jpg?bg-color=ffffff&pad=0&fit=bounds&height=550&optimize=medium&width=605",
       "source": "phillips",
       "status": "completed",
       "is_original": true
@@ -972,7 +972,7 @@
       "realised_price": 17780,
       "currency": "GBP",
       "url": "https://www.phillips.com/detail/banksy/216679",
-      "image_url": "",
+      "image_url": "https://dist.phillips.com/auction-assets/UK030225/216679_001.jpg?bg-color=ffffff&pad=0&fit=bounds&height=550&optimize=medium&width=605",
       "source": "phillips",
       "status": "completed",
       "is_original": true
@@ -1084,7 +1084,7 @@
       "realised_price": 25400,
       "currency": "USD",
       "url": "https://www.phillips.com/detail/banksy/214474",
-      "image_url": "",
+      "image_url": "https://dist.phillips.com/auction-assets/NY030225/214474_001.jpg?bg-color=ffffff&pad=0&fit=bounds&height=550&optimize=medium&width=605",
       "source": "phillips",
       "status": "completed",
       "is_original": true
@@ -1100,7 +1100,7 @@
       "realised_price": 76200,
       "currency": "USD",
       "url": "https://www.phillips.com/detail/banksy/213502",
-      "image_url": "",
+      "image_url": "https://dist.phillips.com/auction-assets/NY030225/213502_001.jpg?bg-color=ffffff&pad=0&fit=bounds&height=550&optimize=medium&width=605",
       "source": "phillips",
       "status": "completed",
       "is_original": true
@@ -1676,7 +1676,7 @@
       "realised_price": 825500,
       "currency": "HKD",
       "url": "https://www.phillips.com/detail/banksy/214784",
-      "image_url": "",
+      "image_url": "https://dist.phillips.com/auction-assets/HK030125/214784_001.jpg?bg-color=ffffff&pad=0&fit=bounds&height=550&optimize=medium&width=605",
       "source": "phillips",
       "status": "completed",
       "is_original": true
@@ -4316,7 +4316,7 @@
       "realised_price": 38100,
       "currency": "GBP",
       "url": "https://www.phillips.com/detail/banksy/199953",
-      "image_url": "https://dist.phillips.com/auction-assets/UK030424/199953_001.jpg?bg-color=ffffff&pad=0&fit=bounds&height=550&optimize=medium&width=605",
+      "image_url": "",
       "source": "phillips",
       "status": "completed",
       "is_original": true
@@ -4332,7 +4332,7 @@
       "realised_price": 12700,
       "currency": "GBP",
       "url": "https://www.phillips.com/detail/banksy/209371",
-      "image_url": "https://dist.phillips.com/auction-assets/UK030424/209371_001.jpg?bg-color=ffffff&pad=0&fit=bounds&height=550&optimize=medium&width=605",
+      "image_url": "",
       "source": "phillips",
       "status": "completed",
       "is_original": true
@@ -6690,33 +6690,33 @@
       "is_original": true
     },
     {
-      "id": "tateward-7adad4127da3",
-      "print_name": "Estimated at £10,000 - £15,000",
+      "id": "tateward-1c37b54753ea",
+      "print_name": "Estimated at £12,000 - £14,000",
       "auction_house": "Tate Ward",
       "auction_date": "",
       "edition": "",
-      "low_estimate": 10000,
-      "high_estimate": 15000,
-      "realised_price": 12500,
+      "low_estimate": 12000,
+      "high_estimate": 14000,
+      "realised_price": 15000,
       "currency": "GBP",
-      "url": "https://www.tateward.com/auction/lot/161-banksy-british-1974--gangsta-rat-2004/",
-      "image_url": "https://trumanward.goauction.co.uk/stock/23456-0-small.jpg?v=63923261890090",
+      "url": "https://www.tateward.com/auction/lot/167-banksy-british-1974--pulp-fiction-2004/",
+      "image_url": "https://trumanward.goauction.co.uk/stock/23127-0-small.jpg?v=63923164796047",
       "source": "tateward",
       "status": "completed",
       "is_original": true
     },
     {
-      "id": "tateward-7b9185e559e1",
-      "print_name": "Estimated at £80,000 - £120,000",
+      "id": "tateward-b74b39b6cdac",
+      "print_name": "Estimated at £8,000 - £12,000",
       "auction_house": "Tate Ward",
       "auction_date": "",
       "edition": "",
-      "low_estimate": 80000,
-      "high_estimate": 120000,
-      "realised_price": 97500,
+      "low_estimate": 8000,
+      "high_estimate": 12000,
+      "realised_price": 10625,
       "currency": "GBP",
-      "url": "https://www.tateward.com/auction/lot/165-banksy-british-1974--lenin-on-roller-skates-2003/",
-      "image_url": "https://trumanward.goauction.co.uk/stock/23070-0-small.jpg?v=63922664826357",
+      "url": "https://www.tateward.com/auction/lot/186-banksy-british-1974--barcode-2003/",
+      "image_url": "https://trumanward.goauction.co.uk/stock/23522-2-small.jpg?v=63931394509120",
       "source": "tateward",
       "status": "completed",
       "is_original": true
