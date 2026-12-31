@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T13:28:47Z",
+  "last_updated": "2026-12-31T13:45:53Z",
   "lots": [
     {
       "id": "phillips-ecb3236ca2c5",
@@ -6690,22 +6690,6 @@
       "is_original": true
     },
     {
-      "id": "tateward-b74b39b6cdac",
-      "print_name": "Estimated at £8,000 - £12,000",
-      "auction_house": "Tate Ward",
-      "auction_date": "",
-      "edition": "",
-      "low_estimate": 8000,
-      "high_estimate": 12000,
-      "realised_price": 10625,
-      "currency": "GBP",
-      "url": "https://www.tateward.com/auction/lot/186-banksy-british-1974--barcode-2003/",
-      "image_url": "https://trumanward.goauction.co.uk/stock/23522-2-small.jpg?v=63931394509120",
-      "source": "tateward",
-      "status": "completed",
-      "is_original": true
-    },
-    {
       "id": "tateward-1c37b54753ea",
       "print_name": "Estimated at £12,000 - £14,000",
       "auction_house": "Tate Ward",
@@ -6733,22 +6717,6 @@
       "currency": "GBP",
       "url": "https://www.tateward.com/auction/lot/164-banksy-british-1974--gold-flag-2008/",
       "image_url": "https://trumanward.goauction.co.uk/stock/23466-0-small.jpg?v=63923517244687",
-      "source": "tateward",
-      "status": "completed",
-      "is_original": true
-    },
-    {
-      "id": "tateward-7adad4127da3",
-      "print_name": "Estimated at £10,000 - £15,000",
-      "auction_house": "Tate Ward",
-      "auction_date": "",
-      "edition": "",
-      "low_estimate": 10000,
-      "high_estimate": 15000,
-      "realised_price": 12500,
-      "currency": "GBP",
-      "url": "https://www.tateward.com/auction/lot/161-banksy-british-1974--gangsta-rat-2004/",
-      "image_url": "https://trumanward.goauction.co.uk/stock/23456-0-small.jpg?v=63923261890090",
       "source": "tateward",
       "status": "completed",
       "is_original": true
